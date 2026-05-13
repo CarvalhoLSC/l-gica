@@ -1,0 +1,14 @@
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\bin\Debug\net8.0\MeuPrimeiroProjetoConsole.exe
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\bin\Debug\net8.0\MeuPrimeiroProjetoConsole.deps.json
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\bin\Debug\net8.0\MeuPrimeiroProjetoConsole.runtimeconfig.json
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\bin\Debug\net8.0\MeuPrimeiroProjetoConsole.dll
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\bin\Debug\net8.0\MeuPrimeiroProjetoConsole.pdb
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\MeuPrimeiroProjetoConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\MeuPrimeiroProjetoConsole.AssemblyInfoInputs.cache
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\MeuPrimeiroProjetoConsole.AssemblyInfo.cs
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\MeuPrimeiroProjetoConsole.csproj.CoreCompileInputs.cache
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\MeuPrimeiroProjetoConsole.dll
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\refint\MeuPrimeiroProjetoConsole.dll
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\MeuPrimeiroProjetoConsole.pdb
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\MeuPrimeiroProjetoConsole.genruntimeconfig.cache
+C:\Users\11547.115\Documents\Bradesco\MeuPrimeiroProjetoConsole\obj\Debug\net8.0\ref\MeuPrimeiroProjetoConsole.dll
